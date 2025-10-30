@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canicaldes 2026 — Cursa de Canicròs</title>
+  <meta name="description" content="Canicaldes 2026 — Cursa de canicròs a Caldes de Malavella. 15 de març de 2026.">
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --primary: #0066cc;
+      --secondary: #004c99;
+      --muted: #5f6368;
+      --text: #1a1a1a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+      color: white;
+      padding: 30px 0;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    .navlinks a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+    .navlinks a:hover { text-decoration: underline; }
+    .hero {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #e8e8e8;
+    }
+    main {
+      padding: 40px 16px;
+    }
+    section {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+    }
+    section h2 {
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    ul { margin-left: 20px; }
+    .cta-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+    .cta-btn:hover { background: var(--secondary); }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Canicaldes 2026</div>
+        <div class="navlinks">
+          <a href="#info">Informació</a>
+          <a href="#recorregut">Recorregut</a>
+          <a href="#inscripcions">Inscripcions</a>
+          <a href="#contacte">Contacte</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <h1>Cursa de Canicròs — Caldes de Malavella</h1>
+        <p>15 de març de 2026 · Recinte de la Fira de la Terra</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="info">
+      <h2>Informació</h2>
+      <p><strong>Benvinguts a la Canicaldes 2026!</strong> Una jornada de canicròs oberta a tothom, on esport i natura s’uneixen a Caldes de Malavella.</p>
+      <p><strong>Data:</strong> 15 de març de 2026</p>
+      <p><strong>Lloc:</strong> Recinte de la Fira de la Terra, Caldes de Malavella</p>
+      <p><strong>Categories:</strong></p>
+      <ul>
+        <li>Absolut masculí</li>
+        <li>Absolut femení</li>
+        <li>Canicròs infantil</li>
+      </ul>
+      <p><strong>Activitat gratuïta!</strong> Inclou esmorzar, servei veterinari, ambulància, assegurança de responsabilitat civil, premis per als guanyadors i obsequis per a tots els participants.</p>
+    </section>
+
+    <section id="recorregut">
+      <h2>Recorregut</h2>
+      <p>El recorregut principal tindrà trams de pista i camins naturals al voltant del municipi. Aviat publicarem el mapa detallat amb els punts de sortida i arribada.</p>
+      <a class="cta-btn" href="#">Mapa pròximament</a>
+    </section>
+
+    <section id="inscripcions">
+      <h2>Inscripcions</h2>
+      <p>Les inscripcions s’obriran properament a través d’aquesta mateixa pàgina.</p>
+      <a class="cta-btn" href="#">Inscripcions pròximament</a>
+    </section>
+
+    <section id="resultats">
+      <h2>Resultats</h2>
+      <p>Els resultats oficials es publicaran aquí després de la cursa.</p>
+    </section>
+
+    <section id="contacte">
+      <h2>Contacte</h2>
+      <p>Per a qualsevol dubte o consulta, pots escriure’ns a:</p>
+      <p><strong>📧 canicaldes2026@outlook.com</strong></p>
+      <p>Segueix-nos també a les xarxes socials (pròximament) per estar al dia de totes les novetats.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Canicaldes · Caldes de Malavella · Tots els drets reservats
+  </footer>
+
+</body>
+</html>
